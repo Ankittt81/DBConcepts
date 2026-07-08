@@ -11,7 +11,7 @@ import java.util.Optional;
 import java.util.Scanner;
 
 @Component
-public class BuiltinQuery implements CommandLineRunner {
+public class BuiltinQuery{
     private CategoryRepository categoryRepository;
     private ProductRepository productRepository;
 
@@ -20,9 +20,6 @@ public class BuiltinQuery implements CommandLineRunner {
         this.productRepository = productRepository;
     }
     public void run(){
-        Scanner sc = new Scanner(System.in);
-        int choice=sc.nextInt();
-        if(choice==1){
 //            Category smartWatch = new Category();
 //            smartWatch.setName("Smart Watch");
 //            categoryRepository.save(smartWatch);
@@ -51,11 +48,6 @@ public class BuiltinQuery implements CommandLineRunner {
             else System.out.println("Product not found");
 
             System.out.println(productRepository.count());
-        }
-    }
 
-    @Override
-    public void run(String... args) throws Exception {
-        run();
     }
 }

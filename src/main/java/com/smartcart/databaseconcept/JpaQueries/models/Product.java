@@ -15,6 +15,7 @@ public class Product extends BaseModel{
     private boolean active;
     @ManyToOne
     @JoinColumn(name = "category_id")
+    @lombok.ToString.Exclude
     private Category category;
 }
 
