@@ -12,6 +12,8 @@ public class MainRunner implements CommandLineRunner {
     private BuiltinQuery builtinQuery;
     @Autowired
     private DerivedQuery derivedQuery;
+    @Autowired
+    private JPQLQuery  jpqlQuery;
 
     @Override
     public void run(String... args) throws Exception {
@@ -27,6 +29,8 @@ public class MainRunner implements CommandLineRunner {
         switch (choice) {
             case 1: builtinQuery.run(); break;
             case 2: derivedQuery.run(); break;
+            case 3: jpqlQuery.run(); break;
+
         }
     }
 }

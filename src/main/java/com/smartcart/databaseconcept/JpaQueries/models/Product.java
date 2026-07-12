@@ -1,5 +1,6 @@
 package com.smartcart.databaseconcept.JpaQueries.models;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.Data;
 
@@ -16,6 +17,7 @@ public class Product extends BaseModel{
     @ManyToOne
     @JoinColumn(name = "category_id")
     @lombok.ToString.Exclude
+    @JsonManagedReference
     private Category category;
 }
 

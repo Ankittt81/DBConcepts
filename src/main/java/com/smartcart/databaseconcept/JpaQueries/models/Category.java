@@ -1,5 +1,6 @@
 package com.smartcart.databaseconcept.JpaQueries.models;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Entity;
 import jakarta.persistence.OneToMany;
@@ -15,6 +16,7 @@ import java.util.List;
 public class Category extends BaseModel{
     private String name;
     @OneToMany(mappedBy = "category",cascade = CascadeType.ALL)
+    @JsonBackReference
     private List<Product> products;
 }
 
